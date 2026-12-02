@@ -7,7 +7,10 @@ authors = [
     { name = "Bonsoul Arani (AB)", email = "bonsoul24@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+]
 
 [project.scripts]
 data-engineering-docker = "data_engineering_docker:main"
